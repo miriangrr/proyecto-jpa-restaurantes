@@ -20,14 +20,16 @@ gestiona restaurantes, mesas, clientes y reservas. tiene consultas en jpql para 
 ###  4. pasos para configurar y ejecutar
 1.
    crear la base de datos en mysql:
-   
+```sql   
 create database restaurantes_db;
+```
 
 2.
 cambiar usuario y contraseña si hace falta en src/main/resources/meta-inf/persistence.xml:
-
+```
 <property name="jakarta.persistence.jdbc.user" value="tu_usuario"/>
 <property name="jakarta.persistence.jdbc.password" value="tu_contraseña"/>
+```
 
 3.
 clonar o abrir el proyecto en tu ide, asegurarte de que mysql esté activo y ejecutar la clase Main.java.
