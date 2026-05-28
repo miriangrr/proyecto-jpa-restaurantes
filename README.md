@@ -16,7 +16,7 @@ gestiona restaurantes, mesas, clientes y reservas. tiene consultas en jpql para 
 * hibernate 7.3.1.final
 * mysql
 * maven y lombok
-
+ 
 ###  4. pasos para configurar y ejecutar
 1.
    crear la base de datos en mysql:
